@@ -11,6 +11,7 @@ public class RopeRenderer : MonoBehaviour
     public float maxRopeLength = 5f;
     public int segments = 20;
     public float sagAmount = 1.5f;
+    internal float maxRopeLenght;
     private LineRenderer lineRenderer;
 
     void Start()
