@@ -14,7 +14,15 @@ public class PullingRope : MonoBehaviour
     //klawisze do wciągania
     public KeyCode player1PullKey = KeyCode.Q;
     public KeyCode player2PullKey = KeyCode.RightShift;
+    public Rigidbody2D player1Rb;
+    public Rigidbody2D player2Rb;
 
+
+    private PlayerMovement p1Movement;
+    private PlayerMovement p2Movement;
+
+    private bool p1Pulling;
+    private bool p2Pulling;
     private float currentLenght; // Aktualna długość liny
 
 
@@ -25,6 +33,10 @@ public class PullingRope : MonoBehaviour
             currentLenght = maxRopeLenght;
             ropeJoint.distance = currentLenght;
         }
+        if (player1Rb != null) p1Movement = player1Rb.GetComponent<PlayerMovement>();
+        if ( player2Rb != null) p2Movement = player2Rb.GetComponent<PlayerMovement>();
+                       
+                
     }
 
     
@@ -32,9 +44,43 @@ public class PullingRope : MonoBehaviour
     {
         if (ropeJoint == null) return; // Jeśli joint nie jest przypisany, nie wykonujemy dalszych operacji
 
-        bool isPulling = Input.GetKey(player1PullKey) || Input.GetKey(player2PullKey);
+        bool newP1Pull = Input.GetKey(player1PullKey); 
+        bool newP2Pull = Input.GetKey(player2PullKey);
 
-        if (isPulling) // Jeśli wciągamy, lina się skraca
+        if (p1Movement != null) p1Movement.isPullingRope = newP1Pull;
+        if (p2Movement != null) p2Movement.isPullingRope = newP2Pull;
+
+        if (player1Rb != null) 
+        {
+            if (newP1Pull && !p1Pulling)  // Jeśli gracz 1 zaczyna wciągać linę
+            {
+                player1Rb.velocity = Vector2.zero;
+                player1Rb.constraints = RigidbodyConstraints2D.FreezeAll;
+            }
+            else if (!newP1Pull && p1Pulling) // Jeśli gracz 1 przestaje wciągać linę
+            {
+                player1Rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+            }
+        }
+
+        if (player2Rb != null) 
+        {
+            if (newP2Pull && !p2Pulling) // Jeśli gracz 2 zaczyna wciągać linę
+            {
+                player2Rb.velocity = Vector2.zero;
+                player2Rb.constraints = RigidbodyConstraints2D.FreezeAll;
+            }
+            else if (!newP2Pull && p2Pulling) // Jeśli gracz 2 przestaje wciągać linę
+            {
+                player2Rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+            }
+        }
+            p1Pulling = newP1Pull;
+            p2Pulling = newP2Pull;
+            bool isPulling = p1Pulling || p2Pulling; // Sprawdzenie, czy którykolwiek gracz wciąga linę
+
+
+            if (isPulling) // Jeśli wciągamy, lina się skraca
 
         {
             currentLenght -= pullSpeed * Time.deltaTime;
@@ -50,7 +96,7 @@ public class PullingRope : MonoBehaviour
 
         if (ropeRenderer != null) // Aktualizacja fizyki i wyglądu liny
         {
-            ropeRenderer.maxRopeLenght = currentLenght; ;
+            ropeRenderer.maxRopeLenght = currentLenght;
         }
     }
 }

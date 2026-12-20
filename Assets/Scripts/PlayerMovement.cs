@@ -37,6 +37,7 @@ public class PlayerMovement : MonoBehaviour
     private bool isTouchingWall;
     private bool isWallGrabbing;
     private float wallGrabTimer;
+    public bool isPullingRope = false;
 
 
     // Wygląd
@@ -154,7 +155,7 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
-        if (jumpPressed && isGrounded && !isAnchored)  // Jeśli gracz naciśnie przycisk skoku, jest na ziemi i nie jest zakotwiczony, wykonaj skok
+        if (jumpPressed && isGrounded && !isAnchored && !isPullingRope)  // Jeśli gracz naciśnie przycisk skoku, jest na ziemi i nie jest zakotwiczony, wykonaj skok
         {
             rb.velocity = new Vector2(rb.velocity.x, jumpForce);
         }
@@ -171,7 +172,7 @@ public class PlayerMovement : MonoBehaviour
     }
     void FixedUpdate()
     {
-        if (isAnchored || isWallGrabbing) return; // Jeśli gracz jest zakotwiczony lub zaczepiony za ścianę, nie wykonuj ruchu
+        if (isAnchored || isWallGrabbing || isPullingRope) return; // Jeśli gracz jest zakotwiczony lub zaczepiony za ścianę, nie wykonuj ruchu
 
         if (isGrounded) //  Jeśli gracz jest na ziemi, zastosuj normalny ruch
         {
