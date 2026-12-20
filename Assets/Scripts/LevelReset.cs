@@ -16,7 +16,7 @@ public class LevelReset : MonoBehaviour
     {
         if (Input.GetKey(resetKey)) //Jeżeli trzymamy przycisk to timer się zwiększa
         {
-            holdTimer += Time.deltaTime;
+            holdTimer += Time.unscaledDeltaTime;
             if (holdTimer >= holdTime)
             {
                 RestartLevel();
@@ -32,6 +32,7 @@ public class LevelReset : MonoBehaviour
     {   // Funkcja restartująca poziom
         Scene CurrentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(CurrentScene.name);
+        Time.timeScale = 1f;
     }
 }
 
