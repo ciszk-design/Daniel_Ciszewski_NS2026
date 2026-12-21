@@ -488,7 +488,12 @@ namespace Cainos.Common
                 using (new EditorGUI.DisabledScope(IsDisabled))
                 {
                     EditorGUI.BeginChangeCheck();
-                    EditorGUILayout.PropertyField(property, label, true, GUILayout.MinWidth(0f));
+
+                    //giving one more indent for array property, so their can be drawn correctly inside a enclosing group.
+                    using (new EditorGUI.IndentLevelScope(property.isArray && property.propertyType != SerializedPropertyType.String ? 1 : 0))
+                    {
+                        EditorGUILayout.PropertyField(property, label, true, GUILayout.MinWidth(0f));
+                    }
                     if (EditorGUI.EndChangeCheck())
                     {
                         serializedObject.ApplyModifiedProperties();

@@ -1,15 +1,9 @@
-﻿Pixel Art Platformer - Village Props
-
-2.3.2
-	- Editor scripts simplified.
-
-2.3.1
-	- Update included [Lucid Editor] to 1.1.0.
+Pixel Art Platformer - Village Props
 
 2.3.0
 	- Add 20 new props.
 	- Chest animation control improved.
-	- Tileset collider improved.
+	- Tileset collider impoved.
 	- Platform and ladder sprites improved.
 
 2.2.0
