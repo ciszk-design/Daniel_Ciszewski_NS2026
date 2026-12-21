@@ -8,4 +8,8 @@ AnimatorOverrideController:
   m_PrefabAsset: {fileID: 0}
   m_Name: Player2AnimatorinOverride
   m_Controller: {fileID: 9100000, guid: 61244ac24043ac848991a53b8db7c2a7, type: 2}
-  m_Clips: []
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 8640c582669358d48b1653d3defc6a0f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e6cdaf7eec4e2554eb85803fc9f28ae0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dbbb9d1ea21447043b175a6ab2f496c5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4e62c1b9bb7364f4497314683eddb2cd, type: 2}
