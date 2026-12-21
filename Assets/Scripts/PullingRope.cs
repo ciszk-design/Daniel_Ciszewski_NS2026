@@ -17,13 +17,15 @@ public class PullingRope : MonoBehaviour
     public Rigidbody2D player1Rb;
     public Rigidbody2D player2Rb;
 
-
-    private PlayerMovement p1Movement;
-    private PlayerMovement p2Movement;
+    
+    public PlayerMovement p1Movement;
+    public PlayerMovement p2Movement;
 
     private bool p1Pulling;
     private bool p2Pulling;
     private float currentLenght; // Aktualna długość liny
+
+    
 
 
     void Start()
@@ -44,8 +46,13 @@ public class PullingRope : MonoBehaviour
     {
         if (ropeJoint == null) return; // Jeśli joint nie jest przypisany, nie wykonujemy dalszych operacji
 
-        bool newP1Pull = Input.GetKey(player1PullKey); 
-        bool newP2Pull = Input.GetKey(player2PullKey);
+                
+        bool p1CanPull = p1Movement != null && p1Movement.isGrounded;
+        bool p2CanPull = p2Movement != null && p2Movement.isGrounded;
+
+
+        bool newP1Pull = Input.GetKey(player1PullKey) && p1CanPull;
+        bool newP2Pull = Input.GetKey(player2PullKey) && p2CanPull;
 
         if (p1Movement != null) p1Movement.isPullingRope = newP1Pull;
         if (p2Movement != null) p2Movement.isPullingRope = newP2Pull;

@@ -31,14 +31,14 @@ public class PlayerMovement : MonoBehaviour
     // Komponenty
     private Rigidbody2D rb;
     private float moveInput;
-    private bool isGrounded;
+    public bool isGrounded;
     private bool isAnchored;
     private SpriteRenderer spriteRenderer;
     private bool isTouchingWall;
     private bool isWallGrabbing;
     private float wallGrabTimer;
     public bool isPullingRope = false;
-
+    private Animator animator;
 
     // Wygląd
     public Sprite normalSprite;
@@ -52,6 +52,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
         wallGrabTimer = maxWallGrabTime;
     }
 
@@ -87,7 +88,11 @@ public class PlayerMovement : MonoBehaviour
             holdGrab = Input.GetKey(KeyCode.E);
             jumpPressed = Input.GetKeyDown(KeyCode.W);
             jumpHeld = Input.GetKey(KeyCode.W);
+
+            
+
         }
+
         else //stewrowanie 2gracz
         {
             if (Input.GetKey(KeyCode.LeftArrow)) moveInput = -1f;
@@ -97,6 +102,25 @@ public class PlayerMovement : MonoBehaviour
             holdGrab = Input.GetKey(KeyCode.RightControl);
             jumpPressed = Input.GetKeyDown(KeyCode.UpArrow);
             jumpHeld = Input.GetKey(KeyCode.UpArrow);
+        }
+
+
+
+
+        //animacje (oby nic nie zjebały)
+
+        if (moveInput != 0)
+        {
+            animator.SetBool("isWalking", true);
+
+            if (spriteRenderer != null)
+            {
+                spriteRenderer.flipX = (moveInput < 0);
+            }
+        }
+        else
+        {
+            animator.SetBool("isWalking", false);
         }
 
         if (holdGrab && isTouchingWall && !isGrounded && wallGrabTimer > 0f)  // Jeśli gracz trzyma przycisk, dotyka ściany, nie jest na ziemi i timer grabu jest większy od 0,  złap się ściany
