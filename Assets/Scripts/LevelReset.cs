@@ -5,11 +5,41 @@ using UnityEngine.SceneManagement;
 
 public class LevelReset : MonoBehaviour
 {
-
+    public static LevelReset Instance;
     public KeyCode resetKey = KeyCode.R;
     public float holdTime = 2f;   //Ile trzeba sekundn trzymać do resetu poziomu
-
+    public RectTransform irisCircle;
     private float holdTimer = 0f;
+    private bool isReseting = false;
+    public float transitionDuration = 0.6f;
+    public float maxScale = 30f;
+    
+
+    void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
+
+    void Start()
+    {
+        if (irisCircle != null)
+        {
+            irisCircle.localScale = Vector3.one * maxScale;
+        }
+    }
+
+
+
+
 
 
     void Update()
