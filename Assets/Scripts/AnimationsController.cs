@@ -36,6 +36,7 @@ public class AnimationsController : MonoBehaviour
         animator.SetBool("isGrounded", movement.isGrounded);
         animator.SetBool("isAnchored", movement.isAnchored);
         animator.SetBool("isWallGrabbing", movement.isWallGrabbing);
+        animator.SetBool("isPullingRope", movement.isPullingRope);
 
     }
 }
