@@ -29,21 +29,19 @@ public class PlayerMovement : MonoBehaviour
     public LayerMask groundLayer;
 
     // Komponenty
+    
     private Rigidbody2D rb;
-    private float moveInput;
+    public float moveInput;
     public bool isGrounded;
-    private bool isAnchored;
+    public bool isAnchored;
     private SpriteRenderer spriteRenderer;
     private bool isTouchingWall;
-    private bool isWallGrabbing;
+    public bool isWallGrabbing;
     private float wallGrabTimer;
     public bool isPullingRope = false;
     private Animator animator;
 
-    // Wygląd
-    public Sprite normalSprite;
-    public Sprite anchoredSprite;
-    public Sprite wallGrabSprite;
+    
     
 
 
@@ -104,24 +102,7 @@ public class PlayerMovement : MonoBehaviour
             jumpHeld = Input.GetKey(KeyCode.UpArrow);
         }
 
-
-
-
-        //animacje (oby nic nie zjebały)
-
-        if (moveInput != 0)
-        {
-            animator.SetBool("isWalking", true);
-
-            if (spriteRenderer != null)
-            {
-                spriteRenderer.flipX = (moveInput < 0);
-            }
-        }
-        else
-        {
-            animator.SetBool("isWalking", false);
-        }
+                      
 
         if (holdGrab && isTouchingWall && !isGrounded && wallGrabTimer > 0f)  // Jeśli gracz trzyma przycisk, dotyka ściany, nie jest na ziemi i timer grabu jest większy od 0,  złap się ściany
         {
@@ -134,7 +115,7 @@ public class PlayerMovement : MonoBehaviour
                 rb.velocity = Vector2.zero;
                 rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY | RigidbodyConstraints2D.FreezeRotation;
                 isAnchored = false;
-                if (wallGrabSprite != null) spriteRenderer.sprite = wallGrabSprite;
+                
 
             }
 
@@ -146,7 +127,7 @@ public class PlayerMovement : MonoBehaviour
             {
                 isWallGrabbing = false;
                 rb.constraints = RigidbodyConstraints2D.FreezeRotation;
-                if (normalSprite != null) spriteRenderer.sprite = normalSprite;
+                
             }
     
 
@@ -159,10 +140,7 @@ public class PlayerMovement : MonoBehaviour
                 rb.velocity = Vector2.zero;
                 rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY | RigidbodyConstraints2D.FreezeRotation;
                 
-                if (anchoredSprite != null)
-                {
-                    spriteRenderer.sprite = anchoredSprite; // Zmień sprite na kotwiczke
-                }
+                
             }
         }
         else
@@ -172,10 +150,7 @@ public class PlayerMovement : MonoBehaviour
                 isAnchored = false;
                 rb.constraints = RigidbodyConstraints2D.FreezeRotation;
 
-                if (normalSprite != null)
-                {
-                    spriteRenderer.sprite = normalSprite; // Zmień sprite na zwykly
-                }
+                
             }
         }
 
