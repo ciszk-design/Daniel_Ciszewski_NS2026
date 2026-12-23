@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -39,7 +40,7 @@ public class PlayerMovement : MonoBehaviour
     public bool isWallGrabbing;
     private float wallGrabTimer;
     public bool isPullingRope = false;
-    private Animator animator;
+    public Image grabFilleImage;
 
     
     
@@ -50,7 +51,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-        animator = GetComponent<Animator>();
+        
         wallGrabTimer = maxWallGrabTime;
     }
 
@@ -64,6 +65,7 @@ public class PlayerMovement : MonoBehaviour
         if (isGrounded) // resetuje timer gdy stoi na ziemi
         {
             wallGrabTimer = maxWallGrabTime;
+           
         }
 
         bool hitLeft = wallCheckLeft != null && Physics2D.OverlapCircle(wallCheckLeft.position, wallCheckRadius, groundLayer);
@@ -168,6 +170,18 @@ public class PlayerMovement : MonoBehaviour
             rb.velocity += Vector2.up * Physics2D.gravity.y * (lowJumpMultiplier - 1) * Time.deltaTime;
         }
 
+        // kółko od graba
+        if (grabFilleImage != null)
+        {
+            bool showCircle = isWallGrabbing || wallGrabTimer < maxWallGrabTime;
+            grabFilleImage.gameObject.SetActive(showCircle);
+
+            float ratio = Mathf.Clamp01(wallGrabTimer / maxWallGrabTime);
+            grabFilleImage.fillAmount = ratio;
+
+            grabFilleImage.color = Color.Lerp(Color.red, Color.green, ratio);
+        }
+
     }
     void FixedUpdate()
     {
@@ -182,12 +196,12 @@ public class PlayerMovement : MonoBehaviour
         {
             if (moveInput != 0) 
             {
-                rb.AddForce(new Vector2(moveInput * airSwingForce, 0f));
+                //rb.AddForce(new Vector2(moveInput * airSwingForce, 0f));
 
 
-                if (Mathf.Abs(rb.velocity.x) > maxAirSpeed) // Jeśli prędkość gracza w powietrzu przekracza maksymalną prędkość, ogranicz ją
+                if (Mathf.Sign(rb.velocity.x) != Mathf.Sign(moveInput) || Mathf.Abs(rb.velocity.x) <maxAirSpeed)  // Jeśli prędkość gracza w powietrzu przekracza maksymalną prędkość, 
                 {
-                    rb.velocity = new Vector2(Mathf.Sign(rb.velocity.x) * maxAirSpeed, rb.velocity.y);
+                    rb.AddForce(new Vector2(moveInput * airSwingForce, 0f));                                                                                 //rb.velocity = new Vector2(Mathf.Sign(rb.velocity.x) * maxAirSpeed, rb.velocity.y);
                 }
             }
 

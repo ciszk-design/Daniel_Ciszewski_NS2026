@@ -10,7 +10,9 @@ public class PullingRope : MonoBehaviour
     // długość liny
     public float maxRopeLenght = 4f;
     public float minRopeLenght = 1.2f;
-    public float pullSpeed = 4f;
+    public float pullSpeed = 2f;
+    public float releaseSpeed = 4f;
+
     //klawisze do wciągania
     public KeyCode player1PullKey = KeyCode.Q;
     public KeyCode player2PullKey = KeyCode.RightShift;
@@ -95,7 +97,7 @@ public class PullingRope : MonoBehaviour
         }
         else // Jeśli nie wciągamy, lina powoli się wydłuża
         {
-            currentLenght += pullSpeed * Time.deltaTime;
+            currentLenght += releaseSpeed * Time.deltaTime;
             currentLenght = Mathf.Min(currentLenght, maxRopeLenght);
         }
 
