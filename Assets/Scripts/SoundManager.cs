@@ -17,7 +17,7 @@ public class SoundManager : MonoBehaviour
 
 
     private static SFXLibrary sfxLibrary;
-    
+    private Coroutine musicRoutine;
 
     private void Awake() 
     {
@@ -67,6 +67,45 @@ public class SoundManager : MonoBehaviour
         if (Instance != null && Instance.musicSource != null)
             Instance.musicSource.volume = volume;
     }
+
+    // to do tego jukeboxa co puszcza muze
+    public static void PlayCustomMusic(AudioClip track)
+    {
+        if (Instance == null || Instance.musicSource == null || track == null) return;
+        if (Instance.musicRoutine != null)
+        {
+            Instance.StopCoroutine(Instance.musicRoutine);
+        }
+
+        Instance.musicRoutine = Instance.StartCoroutine(Instance.PlayTrackAndReturn(track));
+
+
+    }
+
+    private System.Collections.IEnumerator PlayTrackAndReturn(AudioClip track)
+    {
+        musicSource.Stop();
+        musicSource.clip = track;
+        musicSource.loop = false;
+        musicSource.Play();
+
+        yield return new WaitForSecondsRealtime(track.length); // nie zawiesi sie przy odliczaniu nawet po esc
+
+        if (backgroundMusic != null)
+        {
+            musicSource.clip = backgroundMusic;
+            musicSource.loop = true;
+            musicSource.Play();
+
+        }
+
+        musicRoutine = null;
+        
+    }
+
+
+
+
 
     public static float GetSFXVolume() => Instance != null && Instance.sfxSource != null ? Instance.sfxSource.volume : 1f;
     public static float GetMusicVolume() => Instance != null && Instance.musicSource != null ? Instance.musicSource.volume : 1f;
