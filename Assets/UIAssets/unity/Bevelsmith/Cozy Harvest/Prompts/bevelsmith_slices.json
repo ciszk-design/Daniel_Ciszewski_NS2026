@@ -1,0 +1,17 @@
+{
+  "format": 2,
+  "kit": "Cozy Harvest",
+  "pixelsPerUnit": 100,
+  "scale": 1,
+  "pieces": [
+    {
+      "name": "key_cap",
+      "left": 4,
+      "top": 6,
+      "right": 4,
+      "bottom": 6,
+      "tiled": false
+    }
+  ],
+  "cursors": []
+}
