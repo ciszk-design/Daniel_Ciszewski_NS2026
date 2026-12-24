@@ -7,12 +7,13 @@ public class MusicSelectorJukebox : MonoBehaviour
 
 
     public GameObject musicMenuPanel;
-    public KeyCode openKey = KeyCode.F;
+    public KeyCode openKey1 = KeyCode.F;
+    public KeyCode openKey2 = KeyCode.Return;
 
 
 
-    
-    
+
+
     void Start()
     {
         if (musicMenuPanel != null)
@@ -22,7 +23,14 @@ public class MusicSelectorJukebox : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(openKey))
+        if (Input.GetKeyDown(openKey1))
+        {
+            if (musicMenuPanel != null)
+            {
+                musicMenuPanel.SetActive(!musicMenuPanel.activeSelf);
+            }
+        }
+        else if (Input.GetKeyDown(openKey2))
         {
             if (musicMenuPanel != null)
             {

@@ -201,7 +201,7 @@ MonoBehaviour:
   wallCheckLeft: {fileID: 1586842460}
   wallCheckRight: {fileID: 754493225}
   wallCheckRadius: 0.2
-  maxWallGrabTime: 4
+  maxWallGrabTime: 10
   groundCheck: {fileID: 1937429411}
   groundCheckRadius: 0.2
   groundLayer:
@@ -2588,7 +2588,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   musicMenuPanel: {fileID: 1455055960}
-  openKey: 102
+  openKey1: 102
+  openKey2: 13
 --- !u!61 &686709833
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3982,7 +3983,7 @@ MonoBehaviour:
   wallCheckLeft: {fileID: 155047499}
   wallCheckRight: {fileID: 28938723}
   wallCheckRadius: 0.2
-  maxWallGrabTime: 4
+  maxWallGrabTime: 10
   groundCheck: {fileID: 1684138908}
   groundCheckRadius: 0.2
   groundLayer:
