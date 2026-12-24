@@ -5640,7 +5640,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sfxSource: {fileID: 1776550954}
   musicSource: {fileID: 1812928563}
-  backgroundMusic: {fileID: 0}
+  backgroundMusic: {fileID: 8300000, guid: f2ecec20516f18e41b0bcf449ac49f9d, type: 3}
 --- !u!114 &1513328975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5664,7 +5664,11 @@ MonoBehaviour:
     - {fileID: 0}
     - {fileID: 0}
   - name: Crouch
-    AudioClips: []
+    AudioClips:
+    - {fileID: 0}
+  - name: Grab
+    AudioClips:
+    - {fileID: 0}
 --- !u!82 &1513328976
 AudioSource:
   m_ObjectHideFlags: 0
