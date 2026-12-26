@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
+using UnityEditorInternal;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -41,6 +42,7 @@ public class PlayerMovement : MonoBehaviour
     private float wallGrabTimer;
     public bool isPullingRope = false;
     public Image grabFilleImage;
+    private bool jumpHeld;
 
     
     
@@ -77,7 +79,7 @@ public class PlayerMovement : MonoBehaviour
         bool holdDown = false;
         bool holdGrab = false;
         bool jumpPressed = false;
-        bool jumpHeld = false;
+        jumpHeld = false;
 
         if (!useArrows) //sterowanie 1gracz
         {
@@ -161,14 +163,7 @@ public class PlayerMovement : MonoBehaviour
             rb.velocity = new Vector2(rb.velocity.x, jumpForce);
         }
 
-        if (rb.velocity.y < 0) //   Jeśli gracz spada, zastosuj większą siłę grawitacji
-        {
-            rb.velocity += Vector2.up * Physics2D.gravity.y * (fallMultiplier - 1) * Time.deltaTime;
-        }
-        else if (rb.velocity.y > 0 && !jumpHeld) // Jeśli gracz wznosi się i nie trzyma przycisku skoku, zastosuj mniejszą siłę grawitacji
-        {
-            rb.velocity += Vector2.up * Physics2D.gravity.y * (lowJumpMultiplier - 1) * Time.deltaTime;
-        }
+        
 
         // kółko od graba
         if (grabFilleImage != null)
@@ -189,7 +184,10 @@ public class PlayerMovement : MonoBehaviour
 
         if (isGrounded) //  Jeśli gracz jest na ziemi, zastosuj normalny ruch
         {
-            rb.velocity = new Vector2(moveInput * moveSpeed, rb.velocity.y);
+
+            float targetX = moveInput * moveSpeed;
+
+            rb.AddForce(Vector2.right * ((targetX - rb.velocity.x) * 12f * rb.mass));
 
         }
         else // Jeśli gracz jest w powietrzu, zastosuj ruch w powietrzu
@@ -205,6 +203,15 @@ public class PlayerMovement : MonoBehaviour
                 }
             }
 
+        }
+
+        if (rb.velocity.y < 0) //   Jeśli gracz spada, zastosuj większą siłę grawitacji
+        {
+            rb.velocity += Vector2.up * Physics2D.gravity.y * (fallMultiplier - 1) * Time.fixedDeltaTime;
+        }
+        else if (rb.velocity.y > 0 && !jumpHeld) // Jeśli gracz wznosi się i nie trzyma przycisku skoku, zastosuj mniejszą siłę grawitacji
+        {
+            rb.velocity += Vector2.up * Physics2D.gravity.y * (lowJumpMultiplier - 1) * Time.fixedDeltaTime;
         }
     }
     // Kółko pokazujące obszar sprawdzania kolizji z ziemią
