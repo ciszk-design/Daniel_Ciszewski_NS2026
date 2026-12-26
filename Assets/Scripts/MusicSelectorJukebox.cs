@@ -1,18 +1,15 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class MusicSelectorJukebox : MonoBehaviour
 {
-
-
     public GameObject musicMenuPanel;
     public KeyCode openKey1 = KeyCode.F;
     public KeyCode openKey2 = KeyCode.Return;
 
-
-
-
+    private int playerNear = 0;
 
     void Start()
     {
@@ -20,39 +17,64 @@ public class MusicSelectorJukebox : MonoBehaviour
             musicMenuPanel.SetActive(false);
     }
 
-    // Update is called once per frame
-    void Update()
+    private bool IsPlayer(Collider2D other)
     {
-        if (Input.GetKeyDown(openKey1))
+        return other.CompareTag("Player")
+            || (other.attachedRigidbody != null && other.attachedRigidbody.CompareTag("Player"));
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        
+        if (IsPlayer(other))
         {
-            if (musicMenuPanel != null)
-            {
-                musicMenuPanel.SetActive(!musicMenuPanel.activeSelf);
-            }
+            playerNear++;
         }
-        else if (Input.GetKeyDown(openKey2))
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (IsPlayer(other))
         {
-            if (musicMenuPanel != null)
+            playerNear--;
+            if (playerNear <= 0)
             {
-                musicMenuPanel.SetActive(!musicMenuPanel.activeSelf);
+                playerNear = 0;
+                if (musicMenuPanel != null)
+                    musicMenuPanel.SetActive(false);
             }
         }
     }
 
-
-
+    // Update is called once per frame
+    void Update()
+    {
+        if (playerNear > 0)
+        {
+            if (Input.GetKeyDown(openKey1) || Input.GetKeyDown(openKey2))
+            {
+                if (musicMenuPanel != null)
+                {
+                    if (musicMenuPanel.activeSelf == true)
+                    {
+                        musicMenuPanel.SetActive(false);
+                    }
+                    else
+                    {
+                        musicMenuPanel.SetActive(true);
+                    }
+                }
+            }
+        }
+    }
 
     public void SelectTrack(AudioClip track)
     {
-
         SoundManager.PlayCustomMusic(track);
 
         if (musicMenuPanel != null)
         {
             musicMenuPanel.SetActive(false);
         }
-
     }
-
-
 }

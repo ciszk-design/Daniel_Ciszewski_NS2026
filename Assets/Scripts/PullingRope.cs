@@ -39,6 +39,7 @@ public class PullingRope : MonoBehaviour
         }
         if (player1Rb != null) p1Movement = player1Rb.GetComponent<PlayerMovement>();
         if ( player2Rb != null) p2Movement = player2Rb.GetComponent<PlayerMovement>();
+        
                        
                 
     }
@@ -92,8 +93,14 @@ public class PullingRope : MonoBehaviour
             if (isPulling) // Jeśli wciągamy, lina się skraca
 
         {
-            currentLenght -= pullSpeed * Time.deltaTime;
-            currentLenght = Mathf.Max(currentLenght, minRopeLenght);
+            float dist = Vector2.Distance(player1Rb.position, player2Rb.position);
+            currentLenght = Mathf.Max(currentLenght - pullSpeed * Time.deltaTime, minRopeLenght, dist - 0.25f);
+
+            if (p1Pulling && player2Rb.position.y < player1Rb.position.y - 0.05f && dist >= currentLenght - 0.3f)
+                player2Rb.velocity = new Vector2(player2Rb.velocity.x, pullSpeed + 2f);
+
+            if (p2Pulling && player1Rb.position.y < player2Rb.position.y - 0.05f && dist >= currentLenght - 0.3f)
+                player1Rb.velocity = new Vector2(player1Rb.velocity.x, pullSpeed + 2f);
         }
         else // Jeśli nie wciągamy, lina powoli się wydłuża
         {
