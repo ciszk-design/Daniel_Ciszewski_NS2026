@@ -5795,17 +5795,14 @@ MonoBehaviour:
     - {fileID: 8300000, guid: 8942c62dcfa70e548972186e9a823fc1, type: 3}
   - name: Walk
     AudioClips:
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
+    - {fileID: 8300000, guid: be9e8c14b00c9434ea30ad42704edc66, type: 3}
+    - {fileID: 8300000, guid: 5641ac3a20cedbf4d983ed2947a3503d, type: 3}
+    - {fileID: 8300000, guid: e83f117480ecdb84fa4a4ccf04c1f6f8, type: 3}
+    - {fileID: 8300000, guid: 9923c60f3b286f84ebde4dd1308045db, type: 3}
+    - {fileID: 8300000, guid: d2d0a00ea51e2314db332e1b2c611fbd, type: 3}
   - name: Crouch
     AudioClips:
-    - {fileID: 8300000, guid: b736191cd197ebc48b59bf0cebc48abd, type: 3}
-    - {fileID: 8300000, guid: e99ecf135bfe1474aa0eff73fe942285, type: 3}
-    - {fileID: 8300000, guid: 08cde4678c2e2f74499ae8132d536931, type: 3}
-    - {fileID: 8300000, guid: e672eb739b6a79c49985c4876f2086c4, type: 3}
+    - {fileID: 8300000, guid: 0243ca6b8483d1d4eade34d2de802ad0, type: 3}
   - name: Grab
     AudioClips:
     - {fileID: 0}
