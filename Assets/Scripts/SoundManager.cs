@@ -103,9 +103,17 @@ public class SoundManager : MonoBehaviour
         
     }
 
+    public static void PlayLoop(string name)
+    {
+        Instance.sfxSource.clip = sfxLibrary.GetRandomClip(name);
+        Instance.sfxSource.loop = true;
+        Instance.sfxSource.Play();
+    }
 
-
-
+    public static void StopLoop()
+    {
+        Instance.sfxSource.Stop();
+    }
 
     public static float GetSFXVolume() => Instance != null && Instance.sfxSource != null ? Instance.sfxSource.volume : 1f;
     public static float GetMusicVolume() => Instance != null && Instance.musicSource != null ? Instance.musicSource.volume : 1f;

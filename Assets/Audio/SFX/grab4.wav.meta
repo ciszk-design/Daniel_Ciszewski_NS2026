@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: e99ecf135bfe1474aa0eff73fe942285
+guid: c73a8c4323bf19b4ab3360bc51a73a93
 AudioImporter:
   externalObjects: {}
   serializedVersion: 7
@@ -8,10 +8,10 @@ AudioImporter:
     loadType: 0
     sampleRateSetting: 0
     sampleRateOverride: 44100
-    compressionFormat: 1
+    compressionFormat: 0
     quality: 1
     conversionMode: 0
-    preloadAudioData: 0
+    preloadAudioData: 1
   platformSettingOverrides: {}
   forceToMono: 0
   normalize: 1

@@ -46,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
     private bool jumpHeld;
 
     private float nextStep;
-    
+    private bool pulling;
 
 
     // Start is called before the first frame update
@@ -164,6 +164,10 @@ public class PlayerMovement : MonoBehaviour
             SoundManager.Play("Walk");
             nextStep = Time.time + 0.30f;
         }
+
+        if (isPullingRope && !pulling) SoundManager.PlayLoop("PullIngRope");
+        else if (!isPullingRope && pulling) SoundManager.StopLoop();
+        pulling = isPullingRope;
 
         if (jumpPressed && isGrounded && !isAnchored && !isPullingRope)  // Jeśli gracz naciśnie przycisk skoku, jest na ziemi i nie jest zakotwiczony, wykonaj skok
         {
