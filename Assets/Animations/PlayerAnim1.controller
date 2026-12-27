@@ -439,6 +439,9 @@ AnimatorStateTransition:
   - m_ConditionMode: 1
     m_ConditionEvent: isAnchored
     m_EventTreshold: 0
+  - m_ConditionMode: 2
+    m_ConditionEvent: isPullingRope
+    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -2445365841527777388}
   m_Solo: 0
