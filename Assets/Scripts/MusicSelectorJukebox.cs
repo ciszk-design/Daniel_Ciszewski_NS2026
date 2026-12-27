@@ -8,6 +8,7 @@ public class MusicSelectorJukebox : MonoBehaviour
     public GameObject musicMenuPanel;
     public KeyCode openKey1 = KeyCode.F;
     public KeyCode openKey2 = KeyCode.Return;
+    public GameObject outline;
 
     private int playerNear = 0;
 
@@ -15,6 +16,8 @@ public class MusicSelectorJukebox : MonoBehaviour
     {
         if (musicMenuPanel != null)
             musicMenuPanel.SetActive(false);
+        if (outline != null)
+            outline.SetActive(false);
     }
 
     private bool IsPlayer(Collider2D other)
@@ -29,6 +32,8 @@ public class MusicSelectorJukebox : MonoBehaviour
         if (IsPlayer(other))
         {
             playerNear++;
+            if (outline != null)
+                outline.SetActive(true);
         }
     }
 
@@ -42,6 +47,8 @@ public class MusicSelectorJukebox : MonoBehaviour
                 playerNear = 0;
                 if (musicMenuPanel != null)
                     musicMenuPanel.SetActive(false);
+                if (outline != null)
+                    outline.SetActive(false);
             }
         }
     }

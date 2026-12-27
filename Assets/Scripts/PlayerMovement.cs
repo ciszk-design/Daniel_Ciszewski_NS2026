@@ -3,7 +3,8 @@ using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using UnityEditorInternal;
 using UnityEngine;
-using UnityEngine.UI;
+using UnityEngine.UIElements;
+using Image = UnityEngine.UI.Image;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -44,7 +45,7 @@ public class PlayerMovement : MonoBehaviour
     public Image grabFilleImage;
     private bool jumpHeld;
 
-    
+    private float nextStep;
     
 
 
@@ -119,7 +120,7 @@ public class PlayerMovement : MonoBehaviour
                 rb.velocity = Vector2.zero;
                 rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY | RigidbodyConstraints2D.FreezeRotation;
                 isAnchored = false;
-                
+                SoundManager.Play("Grab");
 
             }
 
@@ -143,8 +144,8 @@ public class PlayerMovement : MonoBehaviour
                 isAnchored = true;
                 rb.velocity = Vector2.zero;
                 rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY | RigidbodyConstraints2D.FreezeRotation;
-                
-                
+                SoundManager.Play("Crouch");
+
             }
         }
         else
@@ -153,14 +154,21 @@ public class PlayerMovement : MonoBehaviour
             {
                 isAnchored = false;
                 rb.constraints = RigidbodyConstraints2D.FreezeRotation;
-
                 
+
             }
+        }
+
+        if (isGrounded && moveInput != 0 && !isAnchored && !isPullingRope && Time.time >= nextStep)
+        {
+            SoundManager.Play("Walk");
+            nextStep = Time.time + 0.30f;
         }
 
         if (jumpPressed && isGrounded && !isAnchored && !isPullingRope)  // Jeśli gracz naciśnie przycisk skoku, jest na ziemi i nie jest zakotwiczony, wykonaj skok
         {
             rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+            SoundManager.Play("Jump");
         }
 
         
