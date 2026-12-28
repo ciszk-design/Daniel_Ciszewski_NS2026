@@ -45,3 +45,6 @@ TagManager:
   - name: Ground
     uniqueID: 185028239
     locked: 0
+  - name: Water
+    uniqueID: 870395363
+    locked: 0
