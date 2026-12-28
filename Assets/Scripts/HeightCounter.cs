@@ -25,22 +25,36 @@ public class HeightCounter : MonoBehaviour
     {
         if (player1 != null && player2 != null)
         {
-            startY = trackHighest
-                ? Mathf.Max(player1.position.y, player2.position.y)
-                : Mathf.Min(player1.position.y, player2.position.y);
+            if (trackHighest)
+            {
+                startY = Mathf.Max(player1.position.y, player2.position.y);
+            }
+            else
+            {
+                startY = (player1.position.y + player2.position.y) / 2f;
+            }
         }
 
 
 
     }
+
     void Update()
     {
         if (player1 == null || player2 == null || heightText == null) return;
-        float currentY = trackHighest
-            ? Mathf.Max(player1.position.y, player2.position.y)  //? to skrót na if
-            : (player1.position.y + player2.position.y) / 2f;    //: to skrót na else
+        float currentY;
+
+        if (trackHighest)
+        {
+            currentY = Mathf.Max(player1.position.y, player2.position.y);
+        }
+        else
+        {
+            currentY = (player1.position.y + player2.position.y) / 2f;
+        }
 
         int meters = Mathf.Max(0, Mathf.FloorToInt((currentY - startY) * heightScale));
-        heightText.text = meters + "m";
+            heightText.text = meters + "m";
+        
     }
 }

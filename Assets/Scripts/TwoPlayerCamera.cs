@@ -26,7 +26,7 @@ public class TwoPlayerCamera : MonoBehaviour
     private float zoomVelocity;
 
     void Start()
-    { // Pobranie komponentu kamery
+    { // Pobranie kamery
         cam = GetComponent<Camera>();
        
     }

@@ -67,7 +67,7 @@ public class PullingRope : MonoBehaviour
                 player1Rb.velocity = Vector2.zero;
                 player1Rb.constraints = RigidbodyConstraints2D.FreezeAll;
             }
-            else if (!newP1Pull && p1Pulling) // Jeśli gracz 1 przestaje wciągać linę
+            else if (!newP1Pull && p1Pulling && !p1Movement.isAnchored) // Jeśli gracz 1 przestaje wciągać linę i nie kuca
             {
                 player1Rb.constraints = RigidbodyConstraints2D.FreezeRotation;
             }
@@ -80,7 +80,7 @@ public class PullingRope : MonoBehaviour
                 player2Rb.velocity = Vector2.zero;
                 player2Rb.constraints = RigidbodyConstraints2D.FreezeAll;
             }
-            else if (!newP2Pull && p2Pulling) // Jeśli gracz 2 przestaje wciągać linę
+            else if (!newP2Pull && p2Pulling && !p2Movement.isAnchored) // Jeśli gracz 2 przestaje wciągać linę i nie bedzie kucał
             {
                 player2Rb.constraints = RigidbodyConstraints2D.FreezeRotation;
             }

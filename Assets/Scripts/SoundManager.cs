@@ -1,7 +1,6 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using JetBrains.Annotations;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -115,6 +114,21 @@ public class SoundManager : MonoBehaviour
         Instance.sfxSource.Stop();
     }
 
-    public static float GetSFXVolume() => Instance != null && Instance.sfxSource != null ? Instance.sfxSource.volume : 1f;
-    public static float GetMusicVolume() => Instance != null && Instance.musicSource != null ? Instance.musicSource.volume : 1f;
+    public static float GetSFXVolume()
+    {
+        if (Instance != null && Instance.sfxSource != null)
+        {
+            return Instance.sfxSource.volume;
+        }
+        return 1f;
+    }
+
+    public static float GetMusicVolume()
+    {
+        if (Instance != null && Instance.musicSource != null)
+        {
+            return Instance.musicSource.volume;
+        }
+        return 1f;
+    }
 }

@@ -14,7 +14,14 @@ public class VolumeSlider : MonoBehaviour
 
         slider = GetComponent<Slider>();
 
-        slider.value = isMusic ? SoundManager.GetMusicVolume() : SoundManager.GetSFXVolume();
+        if (isMusic)
+        {
+            slider.value = SoundManager.GetMusicVolume();
+        }
+        else
+        {
+            slider.value = SoundManager.GetSFXVolume();
+        }
 
         slider.onValueChanged.RemoveAllListeners();
         slider.onValueChanged.AddListener(v =>

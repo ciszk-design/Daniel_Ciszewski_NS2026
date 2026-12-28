@@ -1,10 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
-using UnityEditorInternal;
 using UnityEngine;
-using UnityEngine.UIElements;
-using Image = UnityEngine.UI.Image;
+using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -153,8 +151,10 @@ public class PlayerMovement : MonoBehaviour
             if (isAnchored) // Jeśli gracz nie trzyma przycisku w dół i jest zakotwiczony, odblokuj ruch
             {
                 isAnchored = false;
-                rb.constraints = RigidbodyConstraints2D.FreezeRotation;
-                
+                if (!isPullingRope)
+                {
+                    rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+                }
 
             }
         }
@@ -211,7 +211,7 @@ public class PlayerMovement : MonoBehaviour
 
                 if (Mathf.Sign(rb.velocity.x) != Mathf.Sign(moveInput) || Mathf.Abs(rb.velocity.x) <maxAirSpeed)  // Jeśli prędkość gracza w powietrzu przekracza maksymalną prędkość, 
                 {
-                    rb.AddForce(new Vector2(moveInput * airSwingForce, 0f));                                                                                 //rb.velocity = new Vector2(Mathf.Sign(rb.velocity.x) * maxAirSpeed, rb.velocity.y);
+                    rb.AddForce(new Vector2(moveInput * airSwingForce, 0f));                                                                                 
                 }
             }
 
@@ -221,7 +221,7 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.velocity += Vector2.up * Physics2D.gravity.y * (fallMultiplier - 1) * Time.fixedDeltaTime;
         }
-        else if (rb.velocity.y > 0 && !jumpHeld) // Jeśli gracz wznosi się i nie trzyma przycisku skoku, zastosuj mniejszą siłę grawitacji
+        else if (rb.velocity.y > 0 && !jumpHeld) // Jeśli gracz wznosi się i nie trzyma przycisku skoku, nizszy skok
         {
             rb.velocity += Vector2.up * Physics2D.gravity.y * (lowJumpMultiplier - 1) * Time.fixedDeltaTime;
         }
