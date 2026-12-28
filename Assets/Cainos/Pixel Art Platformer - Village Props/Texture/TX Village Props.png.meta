@@ -1849,7 +1849,7 @@ TextureImporter:
         width: 153
         height: 163
       alignment: 9
-      pivot: {x: 0.5163399, y: 0.006134969}
+      pivot: {x: 0.5, y: 0.105}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -2962,7 +2962,7 @@ TextureImporter:
         width: 120
         height: 138
       alignment: 9
-      pivot: {x: 0.48333332, y: 0.007246377}
+      pivot: {x: 0.4882187, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -3508,7 +3508,7 @@ TextureImporter:
         width: 19
         height: 32
       alignment: 9
-      pivot: {x: 0.42105263, y: 1}
+      pivot: {x: 0.08649485, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -3524,12 +3524,12 @@ TextureImporter:
       name: TX Village Props - Ladder 01 Side RM 01
       rect:
         serializedVersion: 2
-        x: 280
+        x: 289
         y: 512
-        width: 19
+        width: 4
         height: 32
       alignment: 9
-      pivot: {x: 0.42105263, y: 1}
+      pivot: {x: -0.012060547, y: 1.0000019}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -3550,7 +3550,7 @@ TextureImporter:
         width: 19
         height: 32
       alignment: 9
-      pivot: {x: 0.42105263, y: 1}
+      pivot: {x: 0.08649485, y: 0.997261}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -3818,12 +3818,12 @@ TextureImporter:
       name: TX Village Props - Ladder 01 Side LB
       rect:
         serializedVersion: 2
-        x: 245
+        x: 246
         y: 447
         width: 19
         height: 33
       alignment: 9
-      pivot: {x: 0.57894737, y: 1}
+      pivot: {x: 0.5789474, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -3844,7 +3844,7 @@ TextureImporter:
         width: 19
         height: 33
       alignment: 9
-      pivot: {x: 0.42105263, y: 1}
+      pivot: {x: 0.08649485, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
