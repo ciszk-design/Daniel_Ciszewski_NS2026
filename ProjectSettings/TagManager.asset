@@ -42,9 +42,27 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Player
+    uniqueID: 2718650309
+    locked: 0
   - name: Ground
     uniqueID: 185028239
     locked: 0
   - name: Water
     uniqueID: 870395363
+    locked: 0
+  - name: Background5
+    uniqueID: 4083929791
+    locked: 0
+  - name: Background4
+    uniqueID: 1170806899
+    locked: 0
+  - name: Background3
+    uniqueID: 3383504789
+    locked: 0
+  - name: Background2
+    uniqueID: 3036415999
+    locked: 0
+  - name: Background1
+    uniqueID: 2831887399
     locked: 0

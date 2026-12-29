@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: e4ae38faf1f226d46a64b079260d86d6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2741
+        width: 839
+        height: 621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9db191b60ebe24d92eb9caa819fdd2
+      internalID: 1346739735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_1
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 3081
+        width: 214
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b4a3bb1fbcd5740b1ac938457ddda7
+      internalID: 3954159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_2
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2742
+        width: 428
+        height: 587
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d7711ccad8148341b47d58fae038127
+      internalID: 795430333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_3
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 2616
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e38f15bd75a2544accf19f7d2e6dc2
+      internalID: -1464228121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 2513
+        width: 69
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5824f50c303173b48a716029894b5ae7
+      internalID: 1865905618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_5
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 2513
+        width: 192
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38867d7912bfb540b3c527ed03e3aa3
+      internalID: -1638188322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_6
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 2481
+        width: 155
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a02c8b68788934fba66c110d6f5af6
+      internalID: -1810932134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2406
+        width: 170
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1972e196e99c61d4c83e49d0ec277086
+      internalID: -1219601119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_8
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 2320
+        width: 312
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee65437fa4a18b4ea7a4700206d9437
+      internalID: -1773876076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_9
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 2401
+        width: 93
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26f2f6fbc438feb47b2a81fd16dbf562
+      internalID: -241045484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_10
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 2394
+        width: 283
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a74001d6fc358d488b9dfefc160d558
+      internalID: 57356354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_11
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 2416
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e8c5c3680e8a24cbd7da68a898d9e4
+      internalID: 1300015461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1991
+        width: 475
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f8c7309b51c7149a31afa157eeb11b
+      internalID: -1031957412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_13
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 2188
+        width: 107
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a389991420dc34189341e93a8ef0e0
+      internalID: -1867088911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1899
+        width: 88
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acc534053ff6134a8fc1ba9fd2c1033
+      internalID: 524717518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_15
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1690
+        width: 1053
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2bcedf1c0c2d24c8432e2b82bce562
+      internalID: 1547820700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_16
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1572
+        width: 367
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d13822ecd2f54a419ea133a0b571a27
+      internalID: 1770729762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1548
+        width: 273
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245a4f04596f68b4b9a6943c83430f00
+      internalID: 231578496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_18
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 1644
+        width: 182
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e6e659b6ad88b4db307f858f8ff21c
+      internalID: 1981790009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_19
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 1671
+        width: 118
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa117c8c4d1d98b439b5e81bc98d575d
+      internalID: -958237724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1654
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bca1f01a825ea74ba113938e306eb72
+      internalID: 1636266966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_21
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 1649
+        width: 47
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ed0d6ab93bf194b83f11e3a1491003
+      internalID: -1061508298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_22
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1597
+        width: 49
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5719e9326a3a39e48a473617c0cd415a
+      internalID: 1738508395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_23
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1597
+        width: 122
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811126aab51f0e5488d034f559838b56
+      internalID: -404666154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_24
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1580
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2ba7a2f7e83c14c9c5972adc230284
+      internalID: 1994578092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_25
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1560
+        width: 52
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c4d71d7da4ca3f49909216b77cc59c0
+      internalID: -815448421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_26
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1550
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca5a83fd37bc41458f9c310e3144445
+      internalID: 1893724500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_27
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1498
+        width: 83
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd4591563f6bfd849bfc21a7d82aba7c
+      internalID: -2119388660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_28
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1481
+        width: 127
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 355740222865412439dd58c13b8e324d
+      internalID: -800676983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_29
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1450
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24addb5c4a63734296f1a0fdf846521
+      internalID: -1549697984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_30
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1415
+        width: 71
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da37c9386eee6249893cc0704862d33
+      internalID: 878996696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_31
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1422
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4e6e56553b7ae40871cd0342f74875
+      internalID: -1742246707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1146
+        width: 173
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad7d31b68a20b40458f91f809dd862df
+      internalID: -130722094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_33
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1216
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4975f9866bfe9442bf462a299e43958
+      internalID: -1101826333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_34
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1053
+        width: 719
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13e1bd83f0b62b40a934d62e438173e
+      internalID: 506359694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_35
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1103
+        width: 234
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7d62afa69ab164ab1b6f0c6ab5b08c
+      internalID: 1047111384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_36
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1151
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f15aecc5bce2ab40acb7e14548b1c6d
+      internalID: 1193631836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1078
+        width: 89
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debaa431eca6ad84382c128d96b721d2
+      internalID: 1928118481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_38
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1061
+        width: 152
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 508f259a8f1985946ba1b1d8201c9816
+      internalID: 1968605749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_39
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1058
+        width: 140
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e9dd89915974545ad87a7fae3b1ece
+      internalID: 1075618011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forest parallax vertical cloud full_40
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1075
+        width: 49
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b8fa283bf6b904b998d8ff6048db0c
+      internalID: 1381916844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Forest parallax vertical cloud full_0: 1346739735
+      Forest parallax vertical cloud full_1: 3954159
+      Forest parallax vertical cloud full_10: 57356354
+      Forest parallax vertical cloud full_11: 1300015461
+      Forest parallax vertical cloud full_12: -1031957412
+      Forest parallax vertical cloud full_13: -1867088911
+      Forest parallax vertical cloud full_14: 524717518
+      Forest parallax vertical cloud full_15: 1547820700
+      Forest parallax vertical cloud full_16: 1770729762
+      Forest parallax vertical cloud full_17: 231578496
+      Forest parallax vertical cloud full_18: 1981790009
+      Forest parallax vertical cloud full_19: -958237724
+      Forest parallax vertical cloud full_2: 795430333
+      Forest parallax vertical cloud full_20: 1636266966
+      Forest parallax vertical cloud full_21: -1061508298
+      Forest parallax vertical cloud full_22: 1738508395
+      Forest parallax vertical cloud full_23: -404666154
+      Forest parallax vertical cloud full_24: 1994578092
+      Forest parallax vertical cloud full_25: -815448421
+      Forest parallax vertical cloud full_26: 1893724500
+      Forest parallax vertical cloud full_27: -2119388660
+      Forest parallax vertical cloud full_28: -800676983
+      Forest parallax vertical cloud full_29: -1549697984
+      Forest parallax vertical cloud full_3: -1464228121
+      Forest parallax vertical cloud full_30: 878996696
+      Forest parallax vertical cloud full_31: -1742246707
+      Forest parallax vertical cloud full_32: -130722094
+      Forest parallax vertical cloud full_33: -1101826333
+      Forest parallax vertical cloud full_34: 506359694
+      Forest parallax vertical cloud full_35: 1047111384
+      Forest parallax vertical cloud full_36: 1193631836
+      Forest parallax vertical cloud full_37: 1928118481
+      Forest parallax vertical cloud full_38: 1968605749
+      Forest parallax vertical cloud full_39: 1075618011
+      Forest parallax vertical cloud full_4: 1865905618
+      Forest parallax vertical cloud full_40: 1381916844
+      Forest parallax vertical cloud full_5: -1638188322
+      Forest parallax vertical cloud full_6: -1810932134
+      Forest parallax vertical cloud full_7: -1219601119
+      Forest parallax vertical cloud full_8: -1773876076
+      Forest parallax vertical cloud full_9: -241045484
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
