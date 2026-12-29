@@ -12,8 +12,9 @@ public class TwoPlayerCamera : MonoBehaviour
     
     public float smoothTime = 0.2f;
 
-
-    public bool useMinY = true;
+    public float minX = -10f;
+    public float maxX = 50f;
+    public float maxY = 30f;
     public float minY = 0f;
 
     public float minZoom = 5f;        
@@ -53,11 +54,9 @@ public class TwoPlayerCamera : MonoBehaviour
             transform.position.z
         );
 
-        
-        if (useMinY && targetPosition.y < minY)
-        {
-            targetPosition.y = minY;
-        }
+
+        targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
+        targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
 
         transform.position = Vector3.SmoothDamp(transform.position, targetPosition, ref velocity, smoothTime);
     }
