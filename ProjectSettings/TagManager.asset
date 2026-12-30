@@ -39,17 +39,11 @@ TagManager:
   - 
   - 
   m_SortingLayers:
-  - name: Default
-    uniqueID: 0
+  - name: Background7
+    uniqueID: 1959269005
     locked: 0
-  - name: Player
-    uniqueID: 2718650309
-    locked: 0
-  - name: Ground
-    uniqueID: 185028239
-    locked: 0
-  - name: Water
-    uniqueID: 870395363
+  - name: Background6
+    uniqueID: 1776417547
     locked: 0
   - name: Background5
     uniqueID: 4083929791
@@ -65,4 +59,16 @@ TagManager:
     locked: 0
   - name: Background1
     uniqueID: 2831887399
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Water
+    uniqueID: 870395363
+    locked: 0
+  - name: Ground
+    uniqueID: 185028239
+    locked: 0
+  - name: Player
+    uniqueID: 2718650309
     locked: 0
